@@ -1,0 +1,13 @@
+/* LoginPage.css */
+@import './SharedStyles.css'; /* shared layout styles */
+
+.loginPage .title {
+  font-size: 2rem;
+  font-weight: bold;
+  text-align: center;
+}
+
+#login {
+  width: 50%;
+  margin-left: 80px;
+}

@@ -1,0 +1,35 @@
+/* QuizGenerator.css */
+@import './SharedStyles.css';
+
+.quiz-container {
+  max-width: 600px;
+  margin: 50px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+.quiz-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.quiz-form .form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.quiz-form label {
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+.generated-quiz {
+  margin-top: 30px;
+  background-color: #eaf4ff;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #bcdfff;
+}
